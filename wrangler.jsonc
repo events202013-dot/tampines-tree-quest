@@ -1,0 +1,6 @@
+{
+  // Tells Cloudflare to publish these files as the Tampines Tree Quest game.
+  "name": "tampines-tree-quest",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./" }
+}
